@@ -1,0 +1,10 @@
+
+faiss-cpu
+sentence-transformers
+PyPDF2
+streamlit
+tqdm
+google-genai
+ipykernel
+python-dotenv
+streamlit
